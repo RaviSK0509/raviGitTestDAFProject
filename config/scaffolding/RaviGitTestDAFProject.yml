@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: RaviGitTestDAFProject
+  gitServerName: raviGit
+  gitUrl: https://github.com/RaviSK0509
+  gitUsername: RaviSK0509
+  gitBranch: main
