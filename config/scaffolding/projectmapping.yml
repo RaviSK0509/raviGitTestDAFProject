@@ -1,0 +1,27 @@
+version: "1.0"
+projectName: RaviGitTestDAFProject
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: Untitled Workflow
+    type: workflow
+    uid: flac572d1a76907142e3b91d
+    stepId: a0
+    reference: GB_1:readGlobalvariable
+  - name: Untitled Workflow
+    type: workflow
+    uid: flac572d1a76907142e3b91d
+    stepId: a2
+    reference: project.ravigittestdaf.integrations:testSF
+- runtimeAlias: SIQA_ERT_RAVI2412
+  assets:
+  - name: Untitled Workflow
+    type: workflow
+    uid: flac572d1a76907142e3b91d
+    stepId: a1
+    reference: GB_1:readGlobalvariable
+  - name: Untitled Workflow
+    type: workflow
+    uid: flac572d1a76907142e3b91d
+    stepId: a3
+    reference: project.ravigittestdaf.integrations:testSF
