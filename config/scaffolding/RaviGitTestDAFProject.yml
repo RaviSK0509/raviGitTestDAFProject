@@ -24,3 +24,6 @@ packages:
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: RaviSK0509
   gitBranch: main
+- name: WmSalesforceRESTProvider
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: supported
