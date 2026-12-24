@@ -20,10 +20,146 @@ packages:
   gitUsername: RaviSK0509
   gitBranch: main
 - name: DADA_RefDataDocTypeTests
+  version: "1.0"
   gitServerName: raviGit
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: RaviSK0509
   gitBranch: main
 - name: WmSalesforceRESTProvider
+  version: 10.7.0.0.198
   wpmServer: https://packages.webmethods.io
   wpmRegistry: supported
+services:
+- serviceName: project.ravigittestdaf.WmSalesforceRESTProvider.com_softwareag_cloudstreams_salesforce_rest_v60.connections:testSF
+  packages:
+  - name: RaviGitTestDAFProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+  - name: WmSalesforceRESTProvider
+    version: 10.7.0.0.198
+- serviceName: project.ravigittestdaf.integrations:testDAF
+  packages:
+  - name: RaviGitTestDAFProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+  - name: WmSalesforceRESTProvider
+    version: 10.7.0.0.198
+- serviceName: DADA_RefDataDocTypeTests.refdata:PersonRefData
+  packages:
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: GB_1:readGlobalvariable
+  packages:
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+- serviceName: pub.globalVariable:getGlobalVariable
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
+- serviceName: SIQAJDBCAdapterTests.adapterServices:getData
+  packages:
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+configurationVariables:
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.accessTokenRefreshURLRequest
+  : URL Query String
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth.consumerSecret
+  : "{AES}eHf4cRQmQGsdZGdqwv2Gdu5j3/2DdfhjYEFvfdCDlKeOgTxvtPpeBi/JaLBMXullLZ8cZZ4B5DmVCjPugrMNMmmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth.consumerId
+  : 3MVG9pe2TCoA1Pf6F9PMP1LEDssUrTwM.jVrqRUVLEd96hRwHOXIvQYjwyPLVfeuQJGEBhiQ1RdhR0If12PD8
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.connectTimeout
+  : "30000"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.connectionEnabled
+  : "true"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.authenticationServerUrl
+  : https://d0o000001qr6keac-dev-ed.my.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.scope
+  : offline_access api refresh_token
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.authorizationHeaderPrefix
+  : Bearer
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.poolable
+  : "true"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.authorizationHeaderInTokenRefresh
+  : "false"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth.accessToken
+  : "{AES}bzO+KX5xKoE0CKrgiYZryN6dVC2rlY1GLAuCSA8WCcrPp48B9XO9sa6+X3ethS/qBlvSayGNcgmlwgWEcXWSBFdatTt9oOsNjTx+DHOPdndlmS6mk3R45E+N7kUhAGjqKQdTl3doF8J3HwcxzGu6hWmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cx.grant_type
+  : refresh_token
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.accessTokenRefreshURL
+  : https://login.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.timeoutType
+  : auto
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.sockBuffSize
+  : "8192"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.providerUrl
+  : https://d0o000001qr6keac-dev-ed.my.salesforce.com
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.retryCount
+  : "4"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.refreshAccessToken
+  : "true"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.authorizationServerUrl
+  : https://d0o000001qr6keac-dev-ed.my.salesforce.com/services/oauth2/authorize
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.readTimeout
+  : "30000"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.instanceURL
+  : https://d0o000001qr6keac-dev-ed.my.salesforce.com
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.oauth_v20.refreshToken
+  : "{AES}iVEYOEICT1x7P9RL3dwVv0pQv1IODTw0Qm0vrSHPR8I0XZ0/KrBE7WODHo6AzR16UMMHidWbQ2UocQ5GJYwT6RznOUEamFTDjP1QES8Wu9rJf5EMPOzAupqRrqIu4vlo"
+  ? cloudstreamsconnection.project..ravigittestdaf..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:testSF.cn.enableCompression
+  : "false"
